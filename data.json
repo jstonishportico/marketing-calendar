@@ -6155,9 +6155,33 @@
       "audienceLink": "",
       "contentLink": "",
       "holidayImage": "assets/holidays/thanksgiving-turkey.png"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Trajecsys Support Session: December 3",
+      "type": "Webinar",
+      "sender": "Trajecsys",
+      "tags": "Clinical Management, Customer Success",
+      "audience": "Current Trajecsys customers",
+      "summary": "Open office hours for current Trajecsys customers, 1–1:45 PM ET. Bring questions about using Trajecsys and get help from the support team.",
+      "registrationLink": "https://events.teams.microsoft.com/event/74cf8e9a-0a5b-41bf-9e17-c2f184e23ce7@6a1c6d42-ff34-458e-b73b-7cb1864b440e",
+      "contentLink": "",
+      "status": "Planned"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "Trajecsys Support Session: January 7",
+      "type": "Webinar",
+      "sender": "Trajecsys",
+      "tags": "Clinical Management, Customer Success",
+      "audience": "Current Trajecsys customers",
+      "summary": "Open office hours for current Trajecsys customers, 1–1:45 PM ET. Bring questions about using Trajecsys and get help from the support team.",
+      "registrationLink": "https://events.teams.microsoft.com/event/9e658954-3bb7-4a96-b3c4-b8b246f8178d@6a1c6d42-ff34-458e-b73b-7cb1864b440e",
+      "contentLink": "",
+      "status": "Planned"
     }
   ],
-  "lastUpdated": "2026-11-23T13:25:00-05:00",
+  "lastUpdated": "2026-12-01T12:00:00-05:00",
   "lastUpdatedBy": "Jessica and Codex calendar update",
   "campaigns": [
     {
