@@ -1558,6 +1558,7 @@
     'Article':        { color: '#ba422d', label: 'Article' },
     'Case Study':     { color: '#00856f', label: 'Case Study' },
     'Webinar':        { color: '#212721', label: 'Webinar' },
+    'Trajecsys Support': { color: '#046353', label: 'Trajecsys Support' },
     'Podcast':        { color: '#ffa300', label: 'Podcast' },
     'Website':        { color: '#ffa300', label: 'Website' },
     'Landing Page':   { color: '#ffa300', label: 'Landing Page' },
@@ -1579,6 +1580,7 @@
     { color: '#00856f', label: 'Case Study' },
     { color: '#ffa300', label: 'Website / Landing Page' },
     { color: '#212721', label: 'Webinar' },
+    { color: '#046353', label: 'Trajecsys Support' },
     { color: '#00ab8e', label: 'Video' },
     { color: '#9c3673', label: 'Product Update' },
     { color: '#da91bc', label: 'Product Comms' },
@@ -1913,7 +1915,7 @@
     return TYPE_OUTLINES[item.type] || '';
   }
   function iconFor(item, className) {
-    const iconType = isMomentum2027(item) ? 'Momentum 2027' : item.type;
+    const iconType = isMomentum2027(item) ? 'Momentum 2027' : (item.type === 'Trajecsys Support' ? 'Webinar' : item.type);
     const icon = TYPE_ICONS[iconType] || '';
     return className === 'pill-icon' ? icon : icon.replace('pill-icon', className);
   }
@@ -2420,6 +2422,9 @@
               '<div class="prop-value">' + (item.date ? fmtDateStr(item.date) : 'Date TBD') + '</div>' +
             '</div>';
 
+    if (item.startTime) {
+      html += '<div class="prop-row"><div class="prop-label">Time</div><div class="prop-value">' + escHtml(item.startTime) + '</div></div>';
+    }
     if (item.status) {
       html += '<div class="prop-row"><div class="prop-label">Status</div><div class="prop-value">' + escHtml(item.status) + '</div></div>';
     }
@@ -2440,6 +2445,9 @@
                 '<div class="prop-label">Brand/Sender</div>' +
                 '<div class="prop-value">' + item.sender + '</div>' +
               '</div>';
+    }
+    if (item.sessionName) {
+      html += '<div class="prop-row"><div class="prop-label">Session</div><div class="prop-value">' + escHtml(item.sessionName) + '</div></div>';
     }
     if (item.summary) {
       html += '<div class="prop-row">' +
@@ -2466,7 +2474,7 @@
     html += '</div>'; // close props-list
 
     // Links
-    const isWebinar = item.type === 'Webinar';
+    const isWebinar = item.type === 'Webinar' || item.type === 'Trajecsys Support';
     const typeDisplayMap = {
       'Event': 'Event Brief', 'Sales Asset': 'One-Pager', 'Website': 'Landing Page',
       'Video': 'Video', 'Email': 'Email', 'Product Comms': 'Email',
@@ -2500,7 +2508,7 @@
       }
       if (hasRegistrationButton) {
         if (item.registrationLink) {
-          html += '<a class="modal-link-secondary" href="' + escHtml(item.registrationLink) + '" target="_blank" rel="noopener">View Registration Page</a>';
+          html += '<a class="modal-link-secondary" href="' + escHtml(item.registrationLink) + '" target="_blank" rel="noopener">' + (item.type === 'Trajecsys Support' ? 'Register for Session' : 'View Registration Page') + '</a>';
         }
       }
       // Use the legacy single-list fallback only when the card does not have
