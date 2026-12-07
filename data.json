@@ -4964,57 +4964,6 @@
       "status": "Planned"
     },
     {
-      "date": "2026-12-02",
-      "title": "Trajecsys Demo Days Dental Assisting Promo Email (One Week Out)",
-      "tags": "Clinical Management, Webinar Promo",
-      "type": "Email",
-      "audience": "Dental Assisting job titles",
-      "sender": "Trajecsys",
-      "summary": "Role-specific one-week promo for the 12/9 Dental Assisting session. HubSpot email preview and audience list pending.",
-      "audienceLink": "",
-      "contentLink": "",
-      "status": "Planned"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Trajecsys Demo Days Dental Assisting Promo Email (Day Before)",
-      "tags": "Clinical Management, Webinar Promo",
-      "type": "Email",
-      "audience": "Dental Assisting job titles",
-      "sender": "Trajecsys",
-      "summary": "Role-specific day-before reminder for the 12/9 Dental Assisting session. HubSpot email preview and audience list pending.",
-      "audienceLink": "",
-      "contentLink": "",
-      "status": "Planned"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Trajecsys Demo Day Dental Assisting Day-Of Invite",
-      "audience": "Dental Assisting job titles",
-      "tags": "Clinical Management, Webinar Promo",
-      "sender": "Trajecsys",
-      "summary": "Day-of invite for the 12/9 Dental Assisting Demo Day. HubSpot email preview and audience list pending.",
-      "type": "Email",
-      "audienceLink": "",
-      "contentLink": "",
-      "status": "Planned"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Trajecsys Demo Day: Dental Assisting",
-      "tags": "Clinical Management, Webinar",
-      "type": "Webinar",
-      "audience": "Dental Assisting job titles",
-      "sender": "Trajecsys",
-      "summary": "Trajecsys Demo Days session at 1:00 PM ET. Event-specific registrant and attendee lists are pending.",
-      "audienceLink": "",
-      "contentLink": "https://welcome.porticoedu.com/cm-demo-days",
-      "status": "Planned",
-      "registrantLink": "",
-      "attendeeLink": "",
-      "contentLabel": "View Registration Page"
-    },
-    {
       "date": "2026-12-10",
       "title": "December Financial Aid Newsletter",
       "series": "Financial Aid",
@@ -6166,7 +6115,7 @@
       "summary": "Open office hours for current Trajecsys customers, 1–1:45 PM ET. Bring questions about using Trajecsys and get help from the support team.",
       "registrationLink": "https://events.teams.microsoft.com/event/74cf8e9a-0a5b-41bf-9e17-c2f184e23ce7@6a1c6d42-ff34-458e-b73b-7cb1864b440e",
       "contentLink": "",
-      "status": "Planned",
+      "status": "Completed",
       "startTime": "1 PM ET"
     },
     {
@@ -6321,10 +6270,123 @@
       "registrationLink": "https://events.teams.microsoft.com/event/d9de2ccb-c974-4e1d-9393-6e54f1f13923@6a1c6d42-ff34-458e-b73b-7cb1864b440e",
       "contentLink": "",
       "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Momentum 2027 Early-Bird One-Month Reminder",
+      "type": "Email",
+      "tags": "Momentum 2027, Registration",
+      "audience": "Momentum audience",
+      "sender": "Portico",
+      "summary": "Sent 12/1. One-month reminder that early-bird pricing ends 12/31. A/B subject variants are linked.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/229109336382?portalId=7762472&preview_key=nhEssnWN&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "contentLinks": [
+        {
+          "label": "View Email Variant B",
+          "url": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/229109336497?portalId=7762472&preview_key=tAZBoqha&_preview=true&from_buffer=false&hsPreviewerApp=email"
+        }
+      ],
+      "contentLabel": "View Email",
+      "status": "Sent"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Trajecsys Support Session Invite - December 2026",
+      "type": "Email",
+      "tags": "Clinical Management, Customer Education",
+      "audience": "Trajecsys customers",
+      "sender": "Trajecsys",
+      "summary": "Sent 12/1 for the 12/3 customer support session.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/229128494439?portalId=7762472&preview_key=GfdaDbhb&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "contentLabel": "View Email",
+      "status": "Sent",
+      "audienceLink": "https://app.hubspot.com/contacts/7762472/objectLists/11206/filters",
+      "audienceLinks": [
+        {
+          "label": "Trajecsys Users - September 2026",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/11206/filters"
+        },
+        {
+          "label": "Trajecsys Support Session - November 5, 2026",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/11408/filters"
+        },
+        {
+          "label": "Customers - Trajecsys",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/10130/filters"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Clinical Product Email - Customer Resend",
+      "type": "Email",
+      "tags": "Clinical Management, Product Update",
+      "audience": "Selected Trajecsys customer",
+      "sender": "Trajecsys",
+      "summary": "Sent 12/3 as a targeted resend of the November clinical product update.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/229366281256?portalId=7762472&preview_key=ycQkPhro&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "contentLabel": "View Email",
+      "status": "Sent"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Trajecsys Support Session Recap - December 2026",
+      "type": "Email",
+      "tags": "Clinical Management, Customer Education",
+      "audience": "12/3 support session attendees and registrants",
+      "sender": "Trajecsys",
+      "summary": "Sent 12/4 with the 12/3 support session recording.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/229405009241?portalId=7762472&preview_key=FrNYcXBM&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "contentLabel": "View Email",
+      "status": "Sent",
+      "audienceLink": "https://app.hubspot.com/contacts/7762472/objectLists/11551/filters",
+      "audienceLinks": [
+        {
+          "label": "12/3 support session attendees",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/11551/filters"
+        },
+        {
+          "label": "12/3 support session registrants",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/11550/filters"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "LISNR Case Study on Portico Blog",
+      "type": "Article",
+      "tags": "Attendance, Case Study",
+      "audience": "Career education leaders",
+      "sender": "Portico",
+      "summary": "Tentative 12/9 Portico Blog publication, after LISNR releases its joint announcement and shares the final link. Partner is aiming for 12/8.",
+      "contentLink": "",
+      "status": "Tentative"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "LISNR Case Study LinkedIn Carousel",
+      "type": "Social",
+      "tags": "Attendance, Case Study",
+      "audience": "Portico LinkedIn audience",
+      "sender": "Portico",
+      "summary": "Tentative 12/9 LinkedIn post. Amanda is creating the carousel; publish after the LISNR announcement and final creative are ready.",
+      "contentLink": "",
+      "status": "Tentative"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Review The juggling act behind every clinical hour",
+      "type": "Article",
+      "tags": "The Commons, Editorial Review",
+      "audience": "The Commons readers",
+      "sender": "The Commons",
+      "summary": "Review the draft and send feedback to the author by end of day 12/9.",
+      "contentLink": "",
+      "status": "In Review"
     }
   ],
-  "lastUpdated": "2026-12-03T10:35:00-05:00",
-  "lastUpdatedBy": "Jessica and Codex calendar update",
+  "lastUpdated": "2026-12-07T09:06:00-05:00",
+  "lastUpdatedBy": "Jessica and Codex calendar reconciliation",
   "campaigns": [
     {
       "name": "Intent-based outbound campaigns",
@@ -6393,20 +6455,20 @@
   ],
   "updated": "2026-10-27",
   "campaignOverview": {
-    "asOf": "2026-11-23",
+    "asOf": "2026-12-07",
     "week": {
       "summary": [
         {
           "title": "Marketing priorities",
-          "text": "Bring in more qualified demo requests and build pipeline through paid campaigns, content, and event follow-up."
+          "text": "Drive qualified demo requests and pipeline through paid campaigns, useful content, and event follow-up."
         },
         {
           "title": "Comms this week",
-          "text": "We’re publishing Ryan’s AI article, sending the Thanksgiving customer reminder, and following up after Career Schools NYS."
+          "text": "LISNR case study and LinkedIn carousel are tentatively set for Wednesday. The December Financial Aid newsletter is planned for Thursday."
         },
         {
           "title": "Coming up",
-          "text": "We’re closed Thursday and Friday. 2026 Credits submissions are due Monday, 11/30, and Dental Assisting Demo Day promotion starts Wednesday, 12/2."
+          "text": "Trajecsys support training runs Monday and Wednesday. The Commons clinical-hours article goes back to the author by Wednesday."
         }
       ],
       "campaigns": [
