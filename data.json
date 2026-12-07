@@ -6383,10 +6383,84 @@
       "summary": "Review the draft and send feedback to the author by end of day 12/11. This is an internal review item; publication is not yet scheduled.",
       "contentLink": "",
       "status": "In Review"
+    },
+    {
+      "date": "2026-12-10",
+      "endDate": "2026-12-11",
+      "title": "PRASFAA",
+      "type": "Event",
+      "tags": "Financial Aid, Conference",
+      "audience": "Financial aid professionals in Puerto Rico",
+      "sender": "Portico",
+      "attendees": "Dale and Tiffany",
+      "summary": "Portico event coverage 12/10–12/11. Dale and Tiffany are attending. The PRASFAA LinkedIn post and sock-raffle QR code were completed before this week.",
+      "contentLink": "",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "PRASFAA Pre-Event Email",
+      "type": "Email",
+      "tags": "Financial Aid, PRASFAA",
+      "audience": "PRASFAA event contacts, pending a usable list",
+      "sender": "Portico",
+      "summary": "Tentative pre-event outreach for the 12/10–12/11 conference. Send only if an appropriate event list is received and verified in HubSpot.",
+      "audienceLink": "",
+      "contentLink": "",
+      "status": "Tentative — pending email list"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "PRASFAA Post-Event Email",
+      "type": "Email",
+      "tags": "Financial Aid, PRASFAA",
+      "audience": "PRASFAA attendees or event-sourced contacts, pending a usable list",
+      "sender": "Portico",
+      "summary": "Tentative follow-up after PRASFAA. Confirm attendee or captured-lead list and event takeaways before sending.",
+      "audienceLink": "",
+      "contentLink": "",
+      "status": "Tentative — pending email list"
+    },
+    {
+      "date": "2026-12-14",
+      "endDate": "2026-12-16",
+      "title": "FSA Training Conference",
+      "type": "Event",
+      "tags": "Financial Aid, Conference",
+      "audience": "Financial aid professionals",
+      "sender": "Portico",
+      "attendees": "Portico Financial Aid team",
+      "summary": "Portico Financial Aid team attending the FSA Training Conference 12/14–12/16.",
+      "contentLink": "",
+      "status": "Scheduled"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "FSA Training Conference Pre-Event Email",
+      "type": "Email",
+      "tags": "Financial Aid, FSA Training Conference",
+      "audience": "FSA Training Conference event contacts, pending a usable list",
+      "sender": "Portico",
+      "summary": "Tentative pre-event outreach before the 12/14–12/16 conference. Send only if an appropriate event list is received and verified in HubSpot.",
+      "audienceLink": "",
+      "contentLink": "",
+      "status": "Tentative — pending email list"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "FSA Training Conference Post-Event Email",
+      "type": "Email",
+      "tags": "Financial Aid, FSA Training Conference",
+      "audience": "FSA attendees or event-sourced contacts, pending a usable list",
+      "sender": "Portico",
+      "summary": "Tentative follow-up after the FSA Training Conference. Confirm attendee or captured-lead list and event takeaways before sending.",
+      "audienceLink": "",
+      "contentLink": "",
+      "status": "Tentative — pending email list"
     }
   ],
-  "lastUpdated": "2026-12-07T11:20:00-05:00",
-  "lastUpdatedBy": "Jessica and Codex calendar reconciliation",
+  "lastUpdated": "2026-12-07T13:35:00-05:00",
+  "lastUpdatedBy": "Jessica and Codex GTM event schedule update",
   "campaigns": [
     {
       "name": "Intent-based outbound campaigns",
