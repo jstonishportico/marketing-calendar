@@ -6580,62 +6580,56 @@
       ]
     },
     "month": {
+      "alwaysOnGoal": "Drive qualified demo requests, pipeline, and bookings.",
       "campaigns": [
         {
-          "title": "Portico brand and product awareness",
-          "description": "Help people recognize Portico, understand the products we offer, who we serve, and the value we offer."
+          "title": "Momentum 2027 early bird",
+          "description": "Keep the December 31 pricing deadline visible and convert interest into registrations."
         },
         {
-          "title": "Trajecsys awareness",
-          "description": "Help people understand what Trajecsys is, the value it offers, and that Trajecsys is a Portico brand."
+          "title": "Financial Aid and clinical education events",
+          "description": "Cover PRASFAA and the FSA Training Conference, follow up where we have usable lists, and confirm the 2027 event plan with Sales."
         },
         {
-          "title": "Evergreen campaigns",
-          "description": "Drive awareness and demand for Financial Aid, Attendance, and Clinical Management through paid LinkedIn campaigns and supporting content."
+          "title": "Paid product campaigns",
+          "description": "Keep Financial Aid, Attendance, and Trajecsys Clinical Management in front of target schools through LinkedIn."
         },
         {
-          "title": "Payments launch",
-          "description": "Continue launch communications and sales support."
+          "title": "Customer communications and training",
+          "description": "Send the Financial Aid newsletter and run Trajecsys training sessions to help customers use their products."
         },
         {
-          "title": "Momentum 2027",
-          "description": "Promote early bird registration and the call for proposals."
+          "title": "Search and launch preparation",
+          "description": "Audit standard and AI search, develop CRM Operations and Pathways positioning, and continue Payments launch support."
         },
         {
-          "title": "End of year virtual customer event",
-          "description": "Plan a celebration of customers and champions, a look at sector and product changes, a roadmap preview, and an executive greeting."
-        },
-        {
-          "title": "Events through 2026",
-          "description": "Use event communications and follow-up to help turn conference interest into meetings and demos."
+          "title": "LISNR partner story",
+          "description": "Publish the case study and LinkedIn carousel after the partner announcement and final assets are ready."
         }
       ]
     },
     "quarter": {
+      "alwaysOnGoal": "Drive qualified demo requests, pipeline, and bookings.",
       "campaigns": [
         {
-          "title": "Portico and Trajecsys awareness",
-          "description": "Build recognition of both brands and show how each product helps its intended buyers."
+          "title": "Brand and product demand",
+          "description": "Run Financial Aid, Attendance, and Clinical Management paid campaigns while improving how Portico and Trajecsys appear in standard and AI search."
         },
         {
-          "title": "Financial Aid, Attendance, and Clinical Management",
-          "description": "Run evergreen paid LinkedIn and content campaigns that keep these three product areas visible to target schools."
+          "title": "Event promotion and follow-up",
+          "description": "Turn fall conference activity into useful sales follow-up and agree on the 2027 event calendar, audiences, and goals."
         },
         {
-          "title": "Payments launch",
-          "description": "Continue product education and sales support for the Payments campaign."
+          "title": "Customer experience",
+          "description": "Improve product communications, Financial Aid updates, and Trajecsys training to support retention and expansion."
         },
         {
-          "title": "Momentum 2027",
-          "description": "Promote early bird registration and customer session proposals."
+          "title": "Momentum 2027 registration",
+          "description": "Promote early bird registration through the December 31 deadline."
         },
         {
-          "title": "Fall events and follow-up",
-          "description": "Use conference promotion and post-event communications to turn interest into meetings and demos."
-        },
-        {
-          "title": "Customer education and community",
-          "description": "Continue newsletters and Trajecsys webinars while planning the end of year virtual customer event."
+          "title": "Launch preparation",
+          "description": "Support the Payments launch and develop positioning for CRM Operations and Pathways."
         }
       ]
     }

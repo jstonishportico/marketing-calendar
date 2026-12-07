@@ -1339,13 +1339,17 @@
     /* The tabs share one spine and sit over one another like binder dividers. */
     .binder-tabs-group { top:190px; left:100%; right:auto; transform:none; align-items:flex-start; isolation:isolate; }
     .binder-tab-wrap { --tab-color:var(--obsidian); z-index:3; margin:0; }
-    .binder-tab-wrap + .binder-tab-wrap { z-index:2; margin-top:-14px; }
-    .binder-tab-wrap:nth-child(2) { --tab-color:var(--event-dark); }
-    .binder-tab-wrap:nth-child(3) { --tab-color:var(--terracotta); z-index:1; }
-    .binder-tab-wrap .binder-tab { width:34px; min-height:116px; padding:16px 0; border-radius:0 9px 9px 0; background:var(--tab-color) !important; box-shadow:4px 5px 12px rgba(33,39,33,.19); transition:width .2s ease,min-height .2s ease,box-shadow .2s ease; }
+    .binder-tab-wrap + .binder-tab-wrap { z-index:2; margin-top:-4px; }
+    #overviewTabWrap { --tab-color:var(--terracotta); }
+    #paidTabWrap { --tab-color:var(--event-dark); }
+    #keyTabWrap { --tab-color:var(--obsidian); z-index:1; }
+    .binder-tab-wrap .binder-tab { width:34px; min-height:116px; padding:16px 0; border-radius:0 9px 9px 0; background:var(--tab-color) !important; box-shadow:4px 5px 12px rgba(33,39,33,.19); transition:transform .2s ease,box-shadow .2s ease; }
     .binder-tab-wrap .binder-tab-text { font-size:10px; letter-spacing:.1em; line-height:1.2; transition:none; }
     .binder-tab-wrap:hover, .binder-tab-wrap.is-open { z-index:7; }
-    .binder-tab-wrap:hover .binder-tab, .binder-tab-wrap.is-open .binder-tab { width:42px; min-height:124px; box-shadow:7px 7px 20px rgba(33,39,33,.28); }
+    .binder-tab-wrap:hover .binder-tab, .binder-tab-wrap.is-open .binder-tab { transform:translateX(10px); box-shadow:7px 7px 20px rgba(33,39,33,.28); }
+    #overviewTabWrap .binder-tab { animation:overview-tab-cue .8s ease-out .7s both; }
+    @keyframes overview-tab-cue { 0%,100% { transform:translateX(0); } 45% { transform:translateX(9px); } }
+    #overviewTabWrap:hover .binder-tab,#overviewTabWrap.is-open .binder-tab { animation:none; }
     .binder-overlay { opacity:0; transition:opacity .2s ease; }
     .binder-overlay.open { opacity:1; }
     .binder-overlay.open .binder-modal { animation:binder-card-in .22s ease-out both; }
@@ -1384,10 +1388,14 @@
     .overview-sidebar p { margin:0 0 12px; color:var(--warm-gray); font-size:12px; }
     .overview-link-pending { display:block; margin-top:9px; color:var(--warm-gray); font-size:12px; font-weight:700; }
     .overview-sidebar a { display:block; width:max-content; max-width:100%; margin-top:9px; color:var(--event-dark); font-size:12px; font-weight:700; text-decoration:underline; text-underline-offset:2px; overflow-wrap:anywhere; }
-    @media(max-width:900px) { .binder-tabs-group { display:flex; position:fixed; top:auto; bottom:0; right:0; left:0; width:auto; transform:none; flex-direction:row; justify-content:center; align-items:flex-end; background:var(--ivory); padding:8px 8px 0; z-index:90; } .binder-tab-wrap,.binder-tab-wrap:nth-child(2),.binder-tab-wrap:nth-child(3) { margin:0 0 0 -8px; } .binder-tab-wrap .binder-tab { width:auto; min-height:44px; padding:10px 13px; border-radius:8px 8px 0 0; } .binder-tab-wrap .binder-tab-text { writing-mode:horizontal-tb; font-size:9px; } .binder-tab-wrap:hover .binder-tab,.binder-tab-wrap.is-open .binder-tab { width:auto; min-height:44px; } }
+    .event-lead-group { border-top:1px solid var(--border); padding:10px 0; }
+    .event-lead-group summary { cursor:pointer; color:var(--obsidian); font-size:12px; font-weight:800; list-style-position:inside; }
+    .event-lead-group summary:focus-visible { outline:2px solid var(--event-dark); outline-offset:3px; }
+    .event-lead-group .event-lead-links { padding:3px 0 5px 15px; }
+    @media(max-width:900px) { .binder-tabs-group { display:flex; position:fixed; top:auto; bottom:0; right:0; left:0; width:auto; transform:none; flex-direction:row; justify-content:center; align-items:flex-end; background:var(--ivory); padding:8px 8px 0; z-index:90; } .binder-tab-wrap,.binder-tab-wrap:nth-child(2),.binder-tab-wrap:nth-child(3) { margin:0 0 0 -4px; } .binder-tab-wrap .binder-tab { width:auto; min-height:44px; padding:10px 13px; border-radius:8px 8px 0 0; } .binder-tab-wrap .binder-tab-text { writing-mode:horizontal-tb; font-size:9px; } #overviewTabWrap .binder-tab { animation:none; } .binder-tab-wrap:hover .binder-tab,.binder-tab-wrap.is-open .binder-tab { transform:translateY(-6px); } }
     @media(max-width:760px) { .overview-summary { grid-template-columns:1fr; gap:14px; } .overview-columns { grid-template-columns:1fr; } .overview-sidebar { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:640px) { .overview-modal,.key-modal { padding:30px 18px; } .overview-switch button { padding:9px 10px; font-size:11px; } .overview-sidebar { grid-template-columns:1fr; } .key-modal #legendRows { grid-template-columns:1fr; } }
-    @media(prefers-reduced-motion:reduce) { .binder-tab-wrap,.binder-overlay { transition:none; } .binder-overlay.open .binder-modal { animation:none; } }
+    @media(prefers-reduced-motion:reduce) { .binder-tab,.binder-overlay { transition:none; } .binder-overlay.open .binder-modal,#overviewTabWrap .binder-tab { animation:none; } }
   </style>
 </head>
 <body>
@@ -1438,9 +1446,9 @@
 
   <!-- Binder tabs: overlapping cards at the calendar edge -->
   <div class="binder-tabs-group" aria-label="Calendar resources">
-    <div class="binder-tab-wrap" id="keyTabWrap">
-      <button class="binder-tab" type="button" aria-expanded="false" aria-controls="keyOverlay">
-        <span class="binder-tab-text">Content Type Key</span>
+    <div class="binder-tab-wrap" id="overviewTabWrap">
+      <button class="binder-tab" type="button" aria-expanded="false" aria-controls="overviewOverlay">
+        <span class="binder-tab-text">Campaign Overview</span>
       </button>
     </div>
     <div class="binder-tab-wrap" id="paidTabWrap">
@@ -1448,9 +1456,9 @@
         <span class="binder-tab-text">Paid Campaigns</span>
       </button>
     </div>
-    <div class="binder-tab-wrap" id="overviewTabWrap">
-      <button class="binder-tab" type="button" aria-expanded="false" aria-controls="overviewOverlay">
-        <span class="binder-tab-text">Campaign Overview</span>
+    <div class="binder-tab-wrap" id="keyTabWrap">
+      <button class="binder-tab" type="button" aria-expanded="false" aria-controls="keyOverlay">
+        <span class="binder-tab-text">Content Type Key</span>
       </button>
     </div>
   </div>
@@ -2335,6 +2343,7 @@
       weekStart = addDays(weekStart, -7);
     }
     render();
+    syncShareUrl();
   });
   document.getElementById('nextBtn').addEventListener('click', () => {
     if (viewMode === 'month') {
@@ -2344,6 +2353,7 @@
       weekStart = addDays(weekStart, 7);
     }
     render();
+    syncShareUrl();
   });
 
   /* View toggle - preserve month when switching to week and back */
@@ -2362,6 +2372,7 @@
     viewMode = 'month';
     syncViewToggle();
     render();
+    syncShareUrl();
   });
   document.getElementById('weekBtn').addEventListener('click', () => {
     if (viewMode === 'week') return;
@@ -2370,6 +2381,7 @@
     viewMode  = 'week';
     syncViewToggle();
     render();
+    syncShareUrl();
   });
 
   /* ─── Modal ──────────────────────────────────────────── */
@@ -2645,6 +2657,25 @@
   let activeBinderButton = null;
   let overviewData = null;
   let overviewPeriod = 'week';
+  function syncShareUrl() {
+    const url = new URL(window.location.href);
+    url.searchParams.set('view', viewMode);
+    if (viewMode === 'week') {
+      url.searchParams.set('date', toDateStr(weekStart));
+      url.searchParams.delete('month');
+    } else {
+      url.searchParams.set('month', viewYear + '-' + String(viewMonth + 1).padStart(2, '0'));
+      url.searchParams.delete('date');
+    }
+    const openOverlay = binderOverlays.find(overlay => overlay.classList.contains('open'));
+    const panel = openOverlay && {overviewOverlay:'overview',paidOverlay:'paid',keyOverlay:'key'}[openOverlay.id];
+    if (panel) url.searchParams.set('panel', panel);
+    else url.searchParams.delete('panel');
+    if (panel === 'overview') url.searchParams.set('period', overviewPeriod);
+    else url.searchParams.delete('period');
+    url.searchParams.delete('overview');
+    history.replaceState(null, '', url);
+  }
   function closeBinderOverlay(restoreFocus = true) {
     binderOverlays.forEach(overlay => {
       overlay.classList.remove('open');
@@ -2656,6 +2687,7 @@
     });
     if (restoreFocus && activeBinderButton) activeBinderButton.focus();
     activeBinderButton = null;
+    syncShareUrl();
   }
   function openBinderOverlay(wrap) {
     closeBinderOverlay(false);
@@ -2667,6 +2699,7 @@
     if (overlay.id === 'overviewOverlay') renderCampaignOverview();
     overlay.classList.add('open');
     overlay.setAttribute('aria-hidden', 'false');
+    syncShareUrl();
     overlay.querySelector('[data-close-overlay]').focus();
   }
   document.querySelectorAll('.binder-tab-wrap').forEach(wrap => {
@@ -2715,7 +2748,7 @@
       ['CS Product Add-Ons','https://app.hubspot.com/submissions/7762472/form/c3f0921f-fb3d-44a3-81aa-d60ee4aabbe5/submissions?redirectUrl=https%3A%2F%2Fapp.hubspot.com%2Fforms%2F7762472%2Fviews%2Fall_forms&dateType=THIS_YEAR&startDate=2026-01-01&endDate=2026-10-19'],
       ['Demo Days demo requests','https://app.hubspot.com/contacts/7762472/objectLists/11349/filters?sortKey=recent_conversion_date&sortOrder=DESC']
     ];
-    const eventLeadLinks = [
+    const eventLeadLinksQ4 = [
       ['Career Schools NYS registrants','https://app.hubspot.com/contacts/7762472/objectLists/11462/filters'],
       ['AARC giveaway submissions','https://app.hubspot.com/contacts/7762472/objectLists/10991/filters'],
       ['OADN giveaway entries','https://app.hubspot.com/contacts/7762472/objectLists/11461/filters'],
@@ -2741,6 +2774,16 @@
       ['CAPPS attendees','https://app.hubspot.com/contacts/7762472/objectLists/11290/filters'],
       ['CAPPS giveaway leads','https://app.hubspot.com/contacts/7762472/objectLists/10776/filters']
     ];
+    const eventLeadLinksQ3 = [
+      ['CCST registrants','https://app.hubspot.com/contacts/7762472/objectLists/11243/filters'],
+      ['CSPEN registrants','https://app.hubspot.com/contacts/7762472/objectLists/11045/filters'],
+      ['FAPSC and CSPEN follow-up leads','https://app.hubspot.com/contacts/7762472/objectLists/11147/filters'],
+      ['FAPSC registrants','https://app.hubspot.com/contacts/7762472/objectLists/10968/filters'],
+      ['CAAHEP giveaway submissions','https://app.hubspot.com/contacts/7762472/objectLists/10993/filters'],
+      ['CAAHEP registrants','https://app.hubspot.com/contacts/7762472/objectLists/10969/filters'],
+      ['AEIRS giveaway submissions','https://app.hubspot.com/contacts/7762472/objectLists/10992/filters'],
+      ['AEIRS registrants','https://app.hubspot.com/contacts/7762472/objectLists/10967/filters']
+    ];
     const quickLinks = [
       ['Submit a Marketing Request','https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Qm0cajT_jkW3O3yxhktEDmSUS03WtSJItO0Qa1cTIstUNDlDVlNUREtEUlQxNU1NRjY1N1dTVk9GOC4u'],
       ['Share Competitor Intel','https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/_layouts/15/listforms.aspx?cid=MzczZWZmMTQtYmM3My00MjBlLTg1YTgtYjdiNGU0MGM2NzA1&nav=YTU0NmVkNzQtMjg4OS00MmU3LWJjZmItYjMxYjA2NjY1MDk0'],
@@ -2749,14 +2792,15 @@
       ['Product Toolkit','https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Product%20Marketing%20Toolkit/Forms/AllItems.aspx']
     ];
     const renderLinks = links => links.map(([label,url]) => '<a href="' + escHtml(url) + '" target="_blank" rel="noopener">' + escHtml(label) + '</a>').join('');
+    const renderEventGroup = (label, links, open) => '<details class="event-lead-group"' + (open ? ' open' : '') + '><summary>' + escHtml(label) + ' (' + links.length + ')</summary><div class="event-lead-links">' + renderLinks(links) + '</div></details>';
     let html = '<div class="overview-period-label">' + dateLabel(range.start) + '–' + dateLabel(range.end) + ' · Updated ' + escHtml(updated) + '</div>';
-    if (overviewPeriod === 'week' && content.alwaysOnGoal) html += '<section class="overview-goal"><h3>Always-on marketing goal</h3><p>' + escHtml(content.alwaysOnGoal) + '</p></section>';
+    if (content.alwaysOnGoal) html += '<section class="overview-goal"><h3>Always-on marketing goal</h3><p>' + escHtml(content.alwaysOnGoal) + '</p></section>';
     if (summary.length) html += '<div class="overview-summary">' + summary.map(part => '<section><h3>' + escHtml(part.title) + '</h3>' + (Array.isArray(part.items) ? '<ul>' + part.items.map(item => '<li>' + escHtml(item) + '</li>').join('') + '</ul>' : '<p>' + escHtml(part.text || '') + '</p>') + '</section>').join('') + '</div>';
     const heading = overviewPeriod === 'week' ? 'Campaigns in motion' : overviewPeriod === 'month' ? new Date(range.start + 'T12:00:00').toLocaleDateString('en-US',{month:'long'}) + ' campaigns' : 'Q' + (Math.floor((Number(range.start.slice(5,7)) - 1) / 3) + 1) + ' campaigns';
     html += '<div class="overview-columns"><section class="overview-campaigns"><h3>' + heading + '</h3>';
     if (overviewPeriod === 'week') html += '<div class="overview-paid"><h4>Paid LinkedIn campaigns</h4><ul><li>Portico Financial Aid</li><li>Portico Attendance</li><li>Trajecsys Clinical Management</li></ul><button type="button" data-open-paid>View paid campaigns →</button></div>';
     html += campaigns.map(c => '<div class="overview-campaign"><h4>' + escHtml(c.title) + '</h4><p>' + escHtml(c.description) + '</p></div>').join('') + '</section>';
-    html += '<aside class="overview-sidebar"><section><h3>Essential sales links</h3><p>Find product interest, event contacts, and Demo Days requests.</p>' + renderLinks(salesLinks) + '</section><section><h3>Event leads and lists</h3><p>Captured contacts and attendee lists from recent conferences.</p>' + renderLinks(eventLeadLinks) + '</section><section><h3>Quick GTM links</h3>' + renderLinks(quickLinks) + '</section></aside></div>';
+    html += '<aside class="overview-sidebar"><section><h3>Essential sales links</h3><p>Find product interest, event contacts, and Demo Days requests.</p>' + renderLinks(salesLinks) + '</section><section><h3>Event leads and lists</h3><p>Registrant lists and captured contacts, grouped by event quarter.</p>' + renderEventGroup('Q4 2026 Events', eventLeadLinksQ4, true) + renderEventGroup('Q3 2026 Events', eventLeadLinksQ3, false) + '</section><section><h3>Quick GTM links</h3>' + renderLinks(quickLinks) + '</section></aside></div>';
     container.innerHTML = html;
     const paidButton = container.querySelector('[data-open-paid]');
     if (paidButton) paidButton.addEventListener('click', () => openBinderOverlay(document.getElementById('paidTabWrap')));
@@ -2765,6 +2809,7 @@
     overviewPeriod = button.dataset.overviewPeriod;
     document.querySelectorAll('[data-overview-period]').forEach(tab => tab.setAttribute('aria-selected',String(tab === button)));
     renderCampaignOverview();
+    syncShareUrl();
   }));
 
   /* ─── Request panel toggle ───────────────────────────── */
@@ -2793,12 +2838,15 @@
       buildIndex();
       buildLegend();
       render();
-      const overviewParam = new URLSearchParams(window.location.search).get('overview');
+      const initialParams = new URLSearchParams(window.location.search);
+      const overviewParam = initialParams.get('period') || initialParams.get('overview');
+      const panelParam = initialParams.get('panel') || (['week','month','quarter'].includes(overviewParam) ? 'overview' : null);
       if (['week','month','quarter'].includes(overviewParam)) {
         overviewPeriod = overviewParam;
         document.querySelectorAll('[data-overview-period]').forEach(tab => tab.setAttribute('aria-selected',String(tab.dataset.overviewPeriod === overviewPeriod)));
-        openBinderOverlay(document.getElementById('overviewTabWrap'));
       }
+      const panelWrap = {overview:'overviewTabWrap',paid:'paidTabWrap',key:'keyTabWrap'}[panelParam];
+      if (panelWrap) openBinderOverlay(document.getElementById(panelWrap));
     })
     .catch(() => { buildIndex(); buildLegend(); render(); });
 </script>
