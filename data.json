@@ -6457,36 +6457,51 @@
   "campaignOverview": {
     "asOf": "2026-12-07",
     "week": {
+      "alwaysOnGoal": "Drive qualified demo requests, pipeline, and bookings.",
       "summary": [
         {
-          "title": "Always-on marketing goal",
-          "text": "Drive qualified demo requests, pipeline, and bookings."
-        },
-        {
           "title": "This week's business focus",
-          "text": "Strengthen customer communications to improve the customer experience and support retention and expansion. Build awareness through PRASFAA and upcoming FSA coverage. Use the LISNR partnership to reach new audiences and build trust."
+          "items": [
+            "Strengthen customer communications and training to improve the customer experience and support retention and expansion.",
+            "Build awareness through PRASFAA and FSA event coverage, and reach new audiences through the LISNR partnership."
+          ]
         },
         {
-          "title": "What we're shipping",
-          "text": "December Financial Aid newsletter Thursday; PRASFAA event coverage this week; LISNR case study and LinkedIn carousel after the partner announcement."
+          "title": "Upcoming comms",
+          "items": [
+            "December Financial Aid newsletter planned for Thursday.",
+            "PRASFAA event coverage this week and FSA coverage ahead of next week's conference.",
+            "LISNR case study and LinkedIn carousel after the partner announcement."
+          ]
         },
         {
-          "title": "Coming up",
-          "text": "Trajecsys support training runs Monday and Wednesday. FSA conference coverage is coming next week."
+          "title": "On the calendar",
+          "items": [
+            "Trajecsys support training Monday and Wednesday; PRASFAA Thursday–Friday and FSA next week.",
+            "CRM Operations positioning and Pathways product marketing work this week."
+          ]
         }
       ],
       "campaigns": [
         {
           "title": "Doubling down on event promotion and follow-up",
-          "description": "Use PRASFAA and FSA event coverage and recent conference follow-up to turn event interest into qualified meetings and demos."
+          "description": "Cover PRASFAA and FSA, follow up with recent event contacts, and work across Marketing and Sales to confirm the 2027 event calendar, audiences, and focus for each event."
         },
         {
           "title": "Brand and product awareness campaigns",
-          "description": "Build recognition for Portico and Trajecsys and show buyers how Financial Aid, Attendance and Skills, Payments, and Clinical Management address their priorities."
+          "description": "Keep the Financial Aid, Attendance, and Clinical Management LinkedIn campaigns running. Audit SEO and AI search so Portico appears accurately and prominently for relevant buyers, including against competitors. Align product names across the site and customer materials."
         },
         {
-          "title": "2026 Credits",
-          "description": "Share selected school stories on The Commons LinkedIn and celebrate the people behind their 2026 wins."
+          "title": "Customer experience and education",
+          "description": "Improve product communications and Trajecsys training so customers get clearer updates and help using their products. Support retention and expansion through a better customer experience."
+        },
+        {
+          "title": "Momentum 2027 early bird registration",
+          "description": "Keep the December 31 early bird deadline visible and turn interest into registrations."
+        },
+        {
+          "title": "Product and partner launch work",
+          "description": "Develop CRM Operations and Pathways positioning, review the Payments product tour for the product page, and publish the LISNR story after the partner announcement."
         }
       ]
     },
