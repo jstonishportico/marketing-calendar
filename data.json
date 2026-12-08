@@ -4977,6 +4977,42 @@
       "status": "Planned"
     },
     {
+      "date": "2026-12-09",
+      "title": "CM Product Comm",
+      "type": "Email",
+      "tags": "Clinical Management, Product Comms",
+      "audience": "Clinical Management customers",
+      "sender": "Portico",
+      "summary": "Product communication planned for Wednesday. Add the HubSpot email preview and send lists once available.",
+      "contentLink": "",
+      "audienceLink": "",
+      "status": "Planned"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "CRM Product Comm",
+      "type": "Email",
+      "tags": "CRM, Product Comms",
+      "audience": "CRM customers",
+      "sender": "Portico",
+      "summary": "Product communication planned for Thursday. Add the HubSpot email preview and send lists once available.",
+      "contentLink": "",
+      "audienceLink": "",
+      "status": "Planned"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "SIS Product Comm",
+      "type": "Email",
+      "tags": "SIS, Product Comms",
+      "audience": "SIS customers",
+      "sender": "Portico",
+      "summary": "Product communication planned for Friday. Add the HubSpot email preview and send lists once available.",
+      "contentLink": "",
+      "audienceLink": "",
+      "status": "Planned"
+    },
+    {
       "date": "2026-12-17",
       "title": "December Portico POV Newsletter",
       "series": "Portico POV",
@@ -6459,8 +6495,8 @@
       "status": "Tentative — pending email list"
     }
   ],
-  "lastUpdated": "2026-12-07T13:35:00-05:00",
-  "lastUpdatedBy": "Jessica and Codex GTM event schedule update",
+  "lastUpdated": "2026-12-08T14:19:10-05:00",
+  "lastUpdatedBy": "Jessica and Codex Product Comms schedule",
   "campaigns": [
     {
       "name": "Intent-based outbound campaigns",
