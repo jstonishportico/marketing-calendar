@@ -6559,10 +6559,30 @@
       "tags": "CRM Operations, Launch",
       "audience": "CRM customers and sales team",
       "sender": "Portico",
-      "summary": "Soft launch with customer email, landing page, brochure and sales deck.",
+      "summary": "CRM Operations soft launch resources for the GTM team. The customer email and landing page are live; positioning and sales materials are in the Product Marketing Toolkit.",
       "status": "Launched",
-      "contentLink": "https://welcome.porticoedu.com/crm-operations",
-      "contentLabel": "View Landing Page"
+      "contentLinks": [
+        {
+          "label": "Positioning Playbook",
+          "url": "https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Product Marketing Toolkit/CRM, SIS, Paperless/CRM Operations - Positioning Playbook.docx?web=1"
+        },
+        {
+          "label": "Landing Page",
+          "url": "https://welcome.porticoedu.com/crm-operations"
+        },
+        {
+          "label": "Email",
+          "url": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/229953683238?portalId=7762472&preview_key=BdRGVkOa&_preview=true&from_buffer=false&hsPreviewerApp=email"
+        },
+        {
+          "label": "Sales Deck",
+          "url": "https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Product Marketing Toolkit/CRM, SIS, Paperless/Portico_CRM_Operations_Sales_Deck.pptx?web=1"
+        },
+        {
+          "label": "Brochure",
+          "url": "https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Product Marketing Toolkit/CRM, SIS, Paperless/Portico_CRM_Operations_Brochure.pdf?web=1"
+        }
+      ]
     },
     {
       "date": "2026-12-10",
@@ -6601,7 +6621,7 @@
       "contentLabel": "View Brochure"
     }
   ],
-  "lastUpdated": "2026-12-10T13:22:00-05:00",
+  "lastUpdated": "2026-12-10T13:28:00-05:00",
   "lastUpdatedBy": "Jessica and Codex Product Comms schedule",
   "campaigns": [
     {
