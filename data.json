@@ -6508,12 +6508,12 @@
       "title": "PRASFAA Post-Event Email",
       "type": "Email",
       "tags": "Financial Aid, PRASFAA",
-      "audience": "PRASFAA attendees or event-sourced contacts, pending a usable list",
+      "audience": "Contacts captured through PRASFAA giveaways",
       "sender": "Portico",
-      "summary": "Tentative follow-up after PRASFAA. Confirm attendee or captured-lead list and event takeaways before sending.",
+      "summary": "Follow up with contacts captured through PRASFAA giveaway forms. Confirm the final captured-lead list and event takeaways before sending.",
       "audienceLink": "",
       "contentLink": "",
-      "status": "Tentative — pending email list"
+      "status": "Planned — verify giveaway contacts"
     },
     {
       "date": "2026-12-14",
@@ -6619,9 +6619,45 @@
       "status": "Available",
       "contentLink": "https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Product Marketing Toolkit/CRM, SIS, Paperless/Portico_CRM_Operations_Brochure.pdf?web=1",
       "contentLabel": "View Brochure"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Momentum Holiday Discount Email",
+      "type": "Email",
+      "tags": "Momentum 2027, Holiday Discount",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Kick off the weeklong Holiday100 offer, an additional $100 off Momentum 2027 early bird registration. Offer ends Friday.",
+      "status": "Planned",
+      "contentLink": "",
+      "audienceLink": ""
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Momentum Holiday Discount Reminder",
+      "type": "Email",
+      "tags": "Momentum 2027, Holiday Discount",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Remind customers that the additional $100 Holiday100 offer ends Friday.",
+      "status": "Planned",
+      "contentLink": "",
+      "audienceLink": ""
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Momentum Holiday Discount Final Email",
+      "type": "Email",
+      "tags": "Momentum 2027, Holiday Discount",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Final reminder for the additional $100 Holiday100 offer before it ends Friday.",
+      "status": "Planned",
+      "contentLink": "",
+      "audienceLink": ""
     }
   ],
-  "lastUpdated": "2026-12-10T13:28:00-05:00",
+  "lastUpdated": "2026-12-14T10:10:00-05:00",
   "lastUpdatedBy": "Jessica and Codex Product Comms schedule",
   "campaigns": [
     {
