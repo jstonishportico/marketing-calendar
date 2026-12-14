@@ -1393,6 +1393,7 @@
     .event-lead-group summary { cursor:pointer; color:var(--obsidian); font-size:12px; font-weight:800; list-style-position:inside; }
     .event-lead-group summary:focus-visible { outline:2px solid var(--event-dark); outline-offset:3px; }
     .event-lead-group .event-lead-links { padding:3px 0 5px 15px; }
+    .event-lead-links .pending-event-list { display:block; margin-top:9px; color:var(--warm-gray); font-size:12px; font-weight:700; }
     @media(max-width:900px) { .binder-tabs-group { display:flex; position:fixed; top:auto; bottom:0; right:0; left:0; width:auto; transform:none; flex-direction:row; justify-content:center; align-items:flex-end; background:var(--ivory); padding:8px 8px 0; z-index:90; } .binder-tab-wrap,.binder-tab-wrap:nth-child(2),.binder-tab-wrap:nth-child(3) { margin:0 0 0 -4px; } .binder-tab-wrap::before { display:none; } .binder-tab-wrap .binder-tab { width:auto; min-height:44px; padding:10px 13px; border-radius:8px 8px 0 0; } .binder-tab-wrap .binder-tab-text { writing-mode:horizontal-tb; font-size:9px; } #overviewTabWrap .binder-tab { animation:none; } .binder-tab-wrap:hover .binder-tab,.binder-tab-wrap.is-open .binder-tab { transform:translateY(-6px); } }
     @media(max-width:760px) { .overview-summary { grid-template-columns:1fr; gap:14px; } .overview-columns { grid-template-columns:1fr; } .overview-sidebar { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:640px) { .overview-modal,.key-modal { padding:30px 18px; } .overview-switch button { padding:9px 10px; font-size:11px; } .overview-sidebar { grid-template-columns:1fr; } .key-modal #legendRows { grid-template-columns:1fr; } }
@@ -2750,6 +2751,7 @@
       ['Demo Days demo requests','https://app.hubspot.com/contacts/7762472/objectLists/11349/filters?sortKey=recent_conversion_date&sortOrder=DESC']
     ];
     const eventLeadLinksQ4 = [
+      ['PRASFAA leads list — pending upload',''],
       ['Career Schools NYS registrants','https://app.hubspot.com/contacts/7762472/objectLists/11462/filters'],
       ['AARC giveaway submissions','https://app.hubspot.com/contacts/7762472/objectLists/10991/filters'],
       ['OADN giveaway entries','https://app.hubspot.com/contacts/7762472/objectLists/11461/filters'],
@@ -2792,7 +2794,7 @@
       ['Brand Toolkit','https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Brand%20Toolkit/Forms/AllItems.aspx'],
       ['Product Toolkit','https://simplifyedinc.sharepoint.com/sites/PorticoMarketingPortal/Product%20Marketing%20Toolkit/Forms/AllItems.aspx']
     ];
-    const renderLinks = links => links.map(([label,url]) => '<a href="' + escHtml(url) + '" target="_blank" rel="noopener">' + escHtml(label) + '</a>').join('');
+    const renderLinks = links => links.map(([label,url]) => url ? '<a href="' + escHtml(url) + '" target="_blank" rel="noopener">' + escHtml(label) + '</a>' : '<span class="pending-event-list">' + escHtml(label) + '</span>').join('');
     const renderEventGroup = (label, links, open) => '<details class="event-lead-group"' + (open ? ' open' : '') + '><summary>' + escHtml(label) + ' (' + links.length + ')</summary><div class="event-lead-links">' + renderLinks(links) + '</div></details>';
     let html = '<div class="overview-period-label">' + dateLabel(range.start) + '–' + dateLabel(range.end) + ' · Updated ' + escHtml(updated) + '</div>';
     if (content.alwaysOnGoal) html += '<section class="overview-goal"><h3>Always-on marketing goal</h3><p>' + escHtml(content.alwaysOnGoal) + '</p></section>';
