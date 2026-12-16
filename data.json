@@ -5076,10 +5076,12 @@
       "type": "Email",
       "audience": "Marketing contacts and Portico roster",
       "sender": "Portico",
-      "summary": "Monthly Portico POV newsletter. Planned for the fourth Thursday, with November and December moved earlier for holiday weeks.",
+      "summary": "Drafted in HubSpot for 12/17. Final review and scheduling pending.",
       "audienceLink": "",
-      "contentLink": "",
-      "status": "Planned"
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/230684049070?portalId=7762472&preview_key=EweCjriX&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "status": "Draft",
+      "contentLabel": "View Email Draft",
+      "hubspotEmailId": "230684049070"
     },
     {
       "date": "2026-10-16",
@@ -6148,16 +6150,16 @@
       "contentLabel": "View Post"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-04",
       "title": "Just because AI can doesn’t mean it should",
       "type": "Article",
       "tags": "The Commons, AI, Thought Leadership",
       "audience": "The Commons readers",
       "sender": "Dr. Ryan Barnhart",
-      "summary": "Planned for publication 11/23. Add the live Commons article URL after publication.",
-      "contentLink": "",
-      "status": "Planned",
-      "contentLabel": "View Article"
+      "summary": "Ryan Barnhart article published on The Commons 12/4.",
+      "contentLink": "https://thecommons.porticoedu.com/just-because-ai-can-doesnt-mean-it-should",
+      "status": "Published",
+      "contentLabel": "Read Article"
     },
     {
       "date": "2026-11-20",
@@ -6468,17 +6470,6 @@
       "contentLabel": "View LinkedIn Post"
     },
     {
-      "date": "2026-12-11",
-      "title": "Review The juggling act behind every clinical hour",
-      "type": "Article",
-      "tags": "The Commons, Editorial Review",
-      "audience": "The Commons readers",
-      "sender": "The Commons",
-      "summary": "Review the draft and send feedback to the author by end of day 12/11. This is an internal review item; publication is not yet scheduled.",
-      "contentLink": "",
-      "status": "In Review"
-    },
-    {
       "date": "2026-12-10",
       "endDate": "2026-12-11",
       "title": "PRASFAA",
@@ -6505,18 +6496,6 @@
     },
     {
       "date": "2026-12-14",
-      "title": "PRASFAA Post-Event Email",
-      "type": "Email",
-      "tags": "Financial Aid, PRASFAA",
-      "audience": "Contacts captured through PRASFAA giveaways",
-      "sender": "Portico",
-      "summary": "Follow up with contacts captured through PRASFAA giveaway forms. Confirm the final captured-lead list and event takeaways before sending.",
-      "audienceLink": "",
-      "contentLink": "",
-      "status": "Planned — verify giveaway contacts"
-    },
-    {
-      "date": "2026-12-14",
       "endDate": "2026-12-16",
       "title": "FSA Training Conference",
       "type": "Event",
@@ -6536,18 +6515,6 @@
       "audience": "FSA Training Conference event contacts, pending a usable list",
       "sender": "Portico",
       "summary": "Tentative pre-event outreach before the 12/14–12/16 conference. Send only if an appropriate event list is received and verified in HubSpot.",
-      "audienceLink": "",
-      "contentLink": "",
-      "status": "Tentative — pending email list"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "FSA Training Conference Post-Event Email",
-      "type": "Email",
-      "tags": "Financial Aid, FSA Training Conference",
-      "audience": "FSA attendees or event-sourced contacts, pending a usable list",
-      "sender": "Portico",
-      "summary": "Tentative follow-up after the FSA Training Conference. Confirm attendee or captured-lead list and event takeaways before sending.",
       "audienceLink": "",
       "contentLink": "",
       "status": "Tentative — pending email list"
@@ -6639,7 +6606,7 @@
       "tags": "Momentum 2027, Holiday Discount",
       "audience": "Momentum prospects and customers",
       "sender": "Portico",
-      "summary": "Remind customers that the additional $100 Holiday100 offer ends Friday.",
+      "summary": "Remind customers that the additional $100 Holiday100 offer ends Friday. Check audience overlap and timing against the Portico POV send on 12/17.",
       "status": "Planned",
       "contentLink": "",
       "audienceLink": ""
@@ -6710,10 +6677,77 @@
       "summary": "Introducing CRM Operations webinar with Lauren and Mark; February 2 date confirmed by Jessica. Registration link and time pending.",
       "status": "Planned",
       "contentLink": ""
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Portico Holiday Batch Processing Schedule",
+      "type": "Email",
+      "tags": "Financial Aid, Customer Notice",
+      "audience": "Portico roster and Financial Aid customers",
+      "sender": "Portico",
+      "summary": "Sent 12/16. Holiday financial aid batch processing schedule.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/230572259878?portalId=7762472&preview_key=rmohqBkj&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "contentLabel": "View Email",
+      "hubspotEmailId": "230572259878",
+      "status": "Sent",
+      "audienceLinks": [
+        {
+          "label": "Portico Roster 2026",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/10472/filters"
+        },
+        {
+          "label": "Financial Aid customers",
+          "url": "https://app.hubspot.com/contacts/7762472/objectLists/9467/filters"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Portico Holiday Email",
+      "type": "Email",
+      "tags": "Portico Brand, Holiday",
+      "audience": "Portico customers and contacts",
+      "sender": "Portico",
+      "summary": "Holiday message planned for Monday. Add HubSpot email preview when drafted.",
+      "contentLink": "",
+      "status": "Planned"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Portico Holiday LinkedIn Post",
+      "type": "Social",
+      "tags": "Portico Brand, Holiday",
+      "audience": "Portico LinkedIn audience",
+      "sender": "Portico",
+      "summary": "Holiday post planned for Tuesday. Add the published LinkedIn URL after posting.",
+      "contentLink": "",
+      "status": "Planned"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Momentum 2027 Early-Bird Deadline Reminder",
+      "type": "Email",
+      "tags": "Momentum 2027, Registration",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Reminder that Momentum 2027 early-bird pricing ends 12/31. Add HubSpot preview when drafted.",
+      "contentLink": "",
+      "status": "Planned"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Momentum 2027 Early-Bird Final Reminder",
+      "type": "Email",
+      "tags": "Momentum 2027, Registration",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Final reminder before the 12/31 early-bird deadline. Add HubSpot preview when drafted.",
+      "contentLink": "",
+      "status": "Planned"
     }
   ],
-  "lastUpdated": "2026-12-14T10:03:00-05:00",
-  "lastUpdatedBy": "Jessica and Codex Product Comms schedule",
+  "lastUpdated": "2026-12-16T13:00:28-05:00",
+  "lastUpdatedBy": "Jessica and Codex December 16 calendar update",
   "campaigns": [
     {
       "name": "Intent-based outbound campaigns",
@@ -6790,7 +6824,7 @@
           "title": "This week's business focus",
           "items": [
             "Drive more Momentum 2027 registrations with this week's holiday promo (Holiday100).",
-            "PRASFAA post-event email to giveaway leads, pending the final registration list; FSA Training Conference support.",
+            "Cover the FSA Training Conference and share the holiday batch processing schedule with customers.",
             "Develop CRM Operations launch assets ahead of the January 12 external launch."
           ]
         },
@@ -6798,8 +6832,8 @@
           "title": "Upcoming comms",
           "items": [
             "Momentum holiday offer email Monday, reminder Thursday, final email Friday.",
-            "PRASFAA follow-up to captured giveaway contacts once the final list is confirmed.",
-            "December Portico POV newsletter Thursday; FSA follow-up is tentative pending a usable list."
+            "Portico holiday batch processing schedule sent Wednesday; December Portico POV draft planned for Thursday.",
+            "Next week: Portico holiday email Monday and LinkedIn post Tuesday; Momentum early-bird reminder Tuesday."
           ]
         },
         {
@@ -6818,7 +6852,7 @@
         },
         {
           "title": "Event coverage and follow-up",
-          "description": "Follow up with PRASFAA giveaway contacts, cover FSA, and work with Sales on the 2027 event calendar and audience priorities."
+          "description": "Cover FSA and work with Sales on the 2027 event calendar and audience priorities."
         },
         {
           "title": "CRM Operations launch preparation",
