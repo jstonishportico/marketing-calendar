@@ -5076,11 +5076,11 @@
       "type": "Email",
       "audience": "Marketing contacts and Portico roster",
       "sender": "Portico",
-      "summary": "Drafted in HubSpot for 12/17. Final review and scheduling pending.",
+      "summary": "December Portico POV newsletter sent 12/17.",
       "audienceLink": "",
       "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/230684049070?portalId=7762472&preview_key=EweCjriX&_preview=true&from_buffer=false&hsPreviewerApp=email",
-      "status": "Draft",
-      "contentLabel": "View Email Draft",
+      "status": "Sent",
+      "contentLabel": "View Email",
       "hubspotEmailId": "230684049070"
     },
     {
@@ -6594,22 +6594,12 @@
       "tags": "Momentum 2027, Holiday Discount",
       "audience": "Momentum prospects and customers",
       "sender": "Portico",
-      "summary": "Kick off the weeklong Holiday100 offer, an additional $100 off Momentum 2027 early bird registration. Offer ends Friday.",
-      "status": "Planned",
-      "contentLink": "",
-      "audienceLink": ""
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Momentum Holiday Discount Reminder",
-      "type": "Email",
-      "tags": "Momentum 2027, Holiday Discount",
-      "audience": "Momentum prospects and customers",
-      "sender": "Portico",
-      "summary": "Remind customers that the additional $100 Holiday100 offer ends Friday. Check audience overlap and timing against the Portico POV send on 12/17.",
-      "status": "Planned",
-      "contentLink": "",
-      "audienceLink": ""
+      "summary": "Sent 12/14. Holiday100 gave registrants an additional $100 off the Momentum 2027 early bird ticket through 12/18.",
+      "status": "Sent",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/230451624014?portalId=7762472&preview_key=zmTfegbo&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "audienceLink": "",
+      "contentLabel": "View Email",
+      "hubspotEmailId": "230451624014"
     },
     {
       "date": "2026-12-18",
@@ -6618,10 +6608,18 @@
       "tags": "Momentum 2027, Holiday Discount",
       "audience": "Momentum prospects and customers",
       "sender": "Portico",
-      "summary": "Final reminder for the additional $100 Holiday100 offer before it ends Friday.",
-      "status": "Planned",
-      "contentLink": "",
-      "audienceLink": ""
+      "summary": "Final Holiday100 reminder sent 12/18 with an A/B subject line test. The offer ended 12/18 at 11:59 PM ET.",
+      "status": "Sent",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/230902031478?portalId=7762472&preview_key=KMLAdBhV&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "audienceLink": "",
+      "contentLabel": "View Email",
+      "hubspotEmailId": "230902031478",
+      "contentLinks": [
+        {
+          "label": "View Email — Version B",
+          "url": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/230901975583?portalId=7762472&preview_key=CJLaZgtc&_preview=true&from_buffer=false&hsPreviewerApp=email"
+        }
+      ]
     },
     {
       "date": "2027-01-12",
@@ -6746,8 +6744,8 @@
       "status": "Planned"
     }
   ],
-  "lastUpdated": "2026-12-16T13:00:28-05:00",
-  "lastUpdatedBy": "Jessica and Codex December 16 calendar update",
+  "lastUpdated": "2026-12-21T13:02:11-05:00",
+  "lastUpdatedBy": "Jessica and Codex December 21 calendar update",
   "campaigns": [
     {
       "name": "Intent-based outbound campaigns",
@@ -6816,55 +6814,49 @@
   ],
   "updated": "2026-10-27",
   "campaignOverview": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-21",
     "week": {
       "alwaysOnGoal": "Drive qualified demo requests, pipeline, and bookings.",
       "summary": [
         {
           "title": "This week's business focus",
           "items": [
-            "Drive more Momentum 2027 registrations with this week's holiday promo (Holiday100).",
-            "Cover the FSA Training Conference and share the holiday batch processing schedule with customers.",
-            "Develop CRM Operations launch assets ahead of the January 12 external launch."
+            "Drive Momentum 2027 registrations before early bird pricing ends 12/31.",
+            "Send the Portico holiday message and keep customer communications clear during the holiday week.",
+            "Continue CRM Operations asset development for the 1/12 external launch and 2/2 webinar."
           ]
         },
         {
           "title": "Upcoming comms",
           "items": [
-            "Momentum holiday offer email Monday, reminder Thursday, final email Friday.",
-            "Portico holiday batch processing schedule sent Wednesday; December Portico POV draft planned for Thursday.",
-            "Next week: Portico holiday email Monday and LinkedIn post Tuesday; Momentum early-bird reminder Tuesday."
+            "Portico holiday email planned 12/21 and LinkedIn post planned 12/22.",
+            "Momentum early bird reminder planned 12/22 and final reminder planned 12/30."
           ]
         },
         {
           "title": "On the calendar",
           "items": [
-            "Trajecsys Pre-Walk Training and FSA start Monday.",
-            "2027 budget planning Tuesday and Q1 campaign/content planning Wednesday.",
-            "CRM Operations external launch January 12; webinar February 2."
+            "Momentum early bird pricing ends 12/31.",
+            "CRM Operations external launch is planned for 1/12, followed by a webinar on 2/2."
           ]
         }
       ],
       "campaigns": [
         {
-          "title": "Momentum holiday registration blitz",
-          "description": "Run the additional $100 Holiday100 offer through Friday, then keep the December 31 early bird deadline visible."
+          "title": "Momentum 2027 registration",
+          "description": "Follow the 12/18 holiday offer with early bird reminders ahead of the 12/31 deadline."
         },
         {
-          "title": "Event coverage and follow-up",
-          "description": "Cover FSA and work with Sales on the 2027 event calendar and audience priorities."
+          "title": "Customer communications",
+          "description": "Send the Portico holiday message this week."
         },
         {
           "title": "CRM Operations launch preparation",
-          "description": "Build from the December soft launch toward the January 12 announcement and February 2 webinar. Prepare the content, creative, email, sales enablement and registration path."
+          "description": "Prepare assets for the 1/12 external launch and 2/2 webinar."
         },
         {
           "title": "Brand and product awareness",
-          "description": "Continue Financial Aid, Attendance and Trajecsys Clinical Management paid campaigns, alongside the search visibility audit."
-        },
-        {
-          "title": "Customer communications and training",
-          "description": "Publish the December Portico POV and continue Trajecsys customer training."
+          "description": "Continue Financial Aid, Attendance and Trajecsys Clinical Management paid campaigns."
         }
       ]
     },
@@ -6877,7 +6869,7 @@
         },
         {
           "title": "Financial Aid event coverage",
-          "description": "Follow up with PRASFAA giveaway contacts, cover FSA and confirm the 2027 event plan with Sales."
+          "description": "FSA conference coverage is complete. Confirm the 2027 event plan with Sales."
         },
         {
           "title": "Paid product campaigns",
@@ -6902,7 +6894,7 @@
         },
         {
           "title": "Events and registration",
-          "description": "Turn fall event contacts into follow-up, confirm the 2027 events plan and drive Momentum registration through the holiday offer and December 31 early bird deadline."
+          "description": "Confirm the 2027 event plan and drive Momentum registration before the 12/31 early bird deadline."
         },
         {
           "title": "Customer experience",
