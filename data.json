@@ -6722,30 +6722,69 @@
       "status": "Planned"
     },
     {
-      "date": "2026-12-22",
-      "title": "Momentum 2027 Early-Bird Deadline Reminder",
+      "date": "2026-12-23",
+      "title": "Momentum 2027 Early-Bird One-Week Reminder",
       "type": "Email",
       "tags": "Momentum 2027, Registration",
       "audience": "Momentum prospects and customers",
       "sender": "Portico",
-      "summary": "Reminder that Momentum 2027 early-bird pricing ends 12/31. Add HubSpot preview when drafted.",
+      "summary": "Sent 12/23. One week left to save $100 before early-bird pricing ends 12/31.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/231330804580?portalId=7762472&preview_key=XlzHkaou&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "status": "Sent",
+      "contentLabel": "View Email",
+      "hubspotEmailId": "231330804580"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Momentum 2027 Early-Bird Day-Before Reminder",
+      "type": "Email",
+      "tags": "Momentum 2027, Registration",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Sent 12/30 at 12:18 PM ET. Save $100 before early-bird pricing ends 12/31.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/231765308557?portalId=7762472&preview_key=aleFHeat&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "status": "Sent",
+      "contentLabel": "View Email",
+      "hubspotEmailId": "231765308557"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Momentum 2027 Early-Bird Last Day Reminder",
+      "type": "Email",
+      "tags": "Momentum 2027, Registration",
+      "audience": "Momentum prospects and customers",
+      "sender": "Portico",
+      "summary": "Scheduled in HubSpot for 12/31 morning using time zone send. Last chance to save $100 before the 11:59 PM ET early-bird deadline.",
+      "contentLink": "https://7762472.hubspotpreview-na1.com/_hcms/preview/email/231770017055?portalId=7762472&preview_key=qHGyrNgA&_preview=true&from_buffer=false&hsPreviewerApp=email",
+      "status": "Scheduled",
+      "contentLabel": "View Email",
+      "hubspotEmailId": "231770017055"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "Simple Surveys Make for Healthier Teams",
+      "type": "Article",
+      "tags": "The Commons, Admissions, Financial Aid, Thought Leadership",
+      "audience": "The Commons readers",
+      "sender": "Stephanie Goodwin",
+      "summary": "Planned publication on The Commons. Stephanie Goodwin explores how short team surveys can surface staff challenges and improve support for students and families.",
       "contentLink": "",
       "status": "Planned"
     },
     {
-      "date": "2026-12-30",
-      "title": "Momentum 2027 Early-Bird Final Reminder",
-      "type": "Email",
-      "tags": "Momentum 2027, Registration",
-      "audience": "Momentum prospects and customers",
-      "sender": "Portico",
-      "summary": "Final reminder before the 12/31 early-bird deadline. Add HubSpot preview when drafted.",
+      "date": "2027-01-14",
+      "title": "Keiser AI Article",
+      "type": "Article",
+      "tags": "The Commons, AI, Thought Leadership",
+      "audience": "The Commons readers",
+      "sender": "The Commons",
+      "summary": "Tentative publication during the week of 1/11. First Keiser article on AI is in progress with Natalie; confirm title and publication date before release.",
       "contentLink": "",
-      "status": "Planned"
+      "status": "Tentative"
     }
   ],
-  "lastUpdated": "2026-12-21T13:02:11-05:00",
-  "lastUpdatedBy": "Jessica and Codex December 21 calendar update",
+  "lastUpdated": "2026-12-30T13:30:00-05:00",
+  "lastUpdatedBy": "Jessica and Codex December 30 calendar update",
   "campaigns": [
     {
       "name": "Intent-based outbound campaigns",
